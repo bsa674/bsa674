@@ -1,35 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=200&section=header&text=Bishal%20Samanta&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=Computational%20Biologist%20%C2%B7%20Machine%20Learning%20for%20the%20Life%20Sciences&descSize=16&descAlignY=54&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=200&section=header&text=Bishal%20Samanta&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=Computational%20Biologist%20%C2%B7%20Spatial%20Omics%20and%20Machine%20Learning&descSize=16&descAlignY=54&animation=fadeIn" width="100%" alt="Bishal Samanta, computational biologist, spatial omics and machine learning" />
 
 <a href="https://bsa674.github.io">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Theory%40EMBL+Fellow+%C2%B7+EMBL+Heidelberg;Self-supervised+learning+for+3D+bioimaging;AlphaFold+pipelines+%C2%B7+RNA+structure+prediction;Explainable+ML+published+in+Bioinformatics+Advances" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=I+read+biology+with+machines;Data+Science+Center+%C2%B7+EMBL+Heidelberg;Spatial+transcriptomics+and+tissue+imaging;Did+the+model+learn+biology+or+a+shortcut%3F" alt="I read biology with machines. Data Science Center, EMBL Heidelberg." />
 </a>
 
-<br/>
-
-<img src="https://img.shields.io/badge/Theory@EMBL_Fellow-EMBL_Heidelberg-6D28D9?style=for-the-badge&labelColor=1e1b4b" />
-<img src="https://img.shields.io/badge/MSc_Computational_Biology-Göttingen_·_GPA_1.3-7C3AED?style=for-the-badge&labelColor=1e1b4b" />
-<img src="https://img.shields.io/badge/BTech_Biotechnology-NIT_Durgapur_·_GPA_4.0-8B5CF6?style=for-the-badge&labelColor=1e1b4b" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Heidelberg,_Germany-4C1D95?style=flat-square&logo=googlemaps&logoColor=A78BFA&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Open_to_relocation-4C1D95?style=flat-square&logo=airplayvideo&logoColor=A78BFA&labelColor=0D1117" />
-
 <br/><br/>
 
-<a href="https://bsa674.github.io"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=aboutdotme&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/bsa674/"><img src="https://img.shields.io/badge/LinkedIn-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:bsamanta674@gmail.com"><img src="https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/bsa674"><img src="https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://doi.org/10.1093/bioadv/vbaf190"><img src="https://img.shields.io/badge/Publication-6D28D9?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=bsa674&label=Profile%20Views&color=7C3AED&style=flat-square" />
-<img src="https://img.shields.io/github/followers/bsa674?label=Followers&style=flat-square&color=7C3AED&labelColor=0D1117" />
-<img src="https://img.shields.io/github/stars/bsa674?label=Stars&style=flat-square&color=7C3AED&labelColor=0D1117" />
+<a href="https://bsa674.github.io"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Portfolio" /></a>
+<a href="https://bsa674.github.io/cv.html"><img src="https://img.shields.io/badge/CV-6D28D9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
+<a href="https://scholar.google.com/citations?user=66M6sysAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-5B21B6?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+<a href="https://www.linkedin.com/in/bsa674/"><img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:bsamanta674@gmail.com"><img src="https://img.shields.io/badge/Email-1e1b4b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -37,320 +20,123 @@
 
 ## About
 
-I build machine learning systems that make biological data legible to a machine — image volumes with no labels, genomes where the signal is buried in a million features, RNA that folds into shapes nobody has annotated.
+I'm a computational biologist at **EMBL's Data Science Center** in Heidelberg, working on spatial omics and machine learning.
 
-Right now I'm a **Theory@EMBL Fellow** at the European Molecular Biology Laboratory in Heidelberg, developing unsupervised representation learning for 3D expansion microscopy. Before that: AlphaFold pipelines at the Max Planck Institute, an RNA structure meta-server at IIMCB Warsaw, and a publication in *Bioinformatics Advances* on explainable ML for antimicrobial resistance.
+- **Spatial transcriptomics:** I work on an in-situ transcriptomics pipeline covering image registration and transcript spot detection, packaged as Nextflow workflows.
+- **Tissue imaging:** I develop deep learning methods that combine 3D X-ray imaging with light sheet microscopy of the same tissue.
 
-I care about the parts that ML-for-biology work usually skips — reproducible pipelines, interpretable models, and code another researcher can actually run. Four countries in six years, one problem.
+I came to EMBL as a **Theory@EMBL Fellow** for my master's thesis. Before that I worked on protein evolution and structure at the Max Planck Institute in Göttingen, RNA 3D structure at IIMCB Warsaw, and antibiotic resistance at the University of Delhi.
 
-**Open to**
+I am most interested in representation learning: what a model picks up from biological data when nobody tells it what to look for, and how to test that honestly.
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/PhD_Positions-7C3AED?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/ML_Scientist_Roles-7C3AED?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Computational_Biology-7C3AED?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Research_Collaborations-7C3AED?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Bioimage_Analysis-7C3AED?style=flat-square&labelColor=0D1117" />
-
-</div>
+**Open to** PhD positions, machine learning scientist roles, and research collaborations in computational biology and bioimage analysis.
 
 ---
 
-## Tech Stack
+## Papers
 
-**Languages**
+- **Cnidarian oocytes reveal conserved actin-driven mechanisms of female meiosis**<br/>
+  Vadapalli, Y., Bhattacharyya, K., Lambert, S., **Samanta, B.**, Politi, A. Z., Klumpp, S. & Lenart, P.<br/>
+  *bioRxiv*, 2026. Preprint, not yet peer reviewed. [10.64898/2026.09.16.751942](https://doi.org/10.64898/2026.09.16.751942)
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,r,bash,cpp,latex&theme=dark" />
-</p>
+- **An explainable machine learning pipeline for prediction of antimicrobial resistance in *Pseudomonas aeruginosa***<br/>
+  Jain, A.\*, Dabburu, G. R.\*, **Samanta, B.**, Singhal, N. & Kumar, M. (\*equal first authors)<br/>
+  *Bioinformatics Advances* 5(1), vbaf190, 2025. [10.1093/bioadv/vbaf190](https://doi.org/10.1093/bioadv/vbaf190)
 
-**Machine Learning & Deep Learning**
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow,opencv&theme=dark" />
-</p>
-
-<img src="https://img.shields.io/badge/XGBoost-5B21B6?style=flat-square" />
-<img src="https://img.shields.io/badge/SHAP-5B21B6?style=flat-square" />
-<img src="https://img.shields.io/badge/Variational_Autoencoders-5B21B6?style=flat-square" />
-<img src="https://img.shields.io/badge/Self--Supervised_Learning-5B21B6?style=flat-square" />
-<img src="https://img.shields.io/badge/Transformers-5B21B6?style=flat-square" />
-<img src="https://img.shields.io/badge/Graph_Neural_Networks-5B21B6?style=flat-square" />
-
-**Computational Biology & Structural Bioinformatics**
-
-<img src="https://img.shields.io/badge/AlphaFold-4C1D95?style=flat-square" />
-<img src="https://img.shields.io/badge/RosettaFoldNA-4C1D95?style=flat-square" />
-<img src="https://img.shields.io/badge/SimRNA-4C1D95?style=flat-square" />
-<img src="https://img.shields.io/badge/ViennaRNA-4C1D95?style=flat-square" />
-<img src="https://img.shields.io/badge/CD--HIT-4C1D95?style=flat-square" />
-<img src="https://img.shields.io/badge/Biopython-4C1D95?style=flat-square" />
-<img src="https://img.shields.io/badge/Multi--omics_Integration-4C1D95?style=flat-square" />
-
-**Infrastructure, Data & Tooling**
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=docker,git,linux,postgres,sqlite,vscode,anaconda&theme=dark" />
-</p>
-
-<img src="https://img.shields.io/badge/HPC_·_SLURM-1e1b4b?style=flat-square" />
-<img src="https://img.shields.io/badge/Streamlit-1e1b4b?style=flat-square" />
-<img src="https://img.shields.io/badge/Plotly-1e1b4b?style=flat-square" />
-<img src="https://img.shields.io/badge/Pandas_·_NumPy-1e1b4b?style=flat-square" />
-
----
-
-## AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:---|:---:|:---|
-| **Representation Learning** | ●●●●● | VAEs and self-supervised architectures for unlabelled 3D image volumes; latent-space phenotyping without manual segmentation |
-| **Explainable ML** | ●●●●● | SHAP-driven interpretability over genomic feature sets; published methodology for antimicrobial resistance prediction |
-| **Classical ML & Ensembles** | ●●●●● | Random Forest, XGBoost, stacking regressors, voting classifiers; feature engineering on sequence and physicochemical data |
-| **Bioimage Analysis** | ●●●●○ | 3D ultrastructure microscopy (U-ExM), modality-agnostic feature extraction, large-scale morphological phenotyping |
-| **Structural Bioinformatics** | ●●●●○ | AlphaFold pipelines, RNA 3D prediction ensembling, secondary-structure feature extraction |
-| **Genomics & Multi-omics** | ●●●●○ | Transcriptomics, 3′ UTR regulatory analysis, motif discovery, pathway enrichment, ncRNA prediction |
-| **Deep Learning Architectures** | ●●●○○ | Transformers for biological sequences, graph neural networks, PyTorch training pipelines |
-
-</div>
+BibTeX and posters are on [my papers page](https://bsa674.github.io/publications.html).
 
 ---
 
 ## Featured Projects
 
-<details>
-<summary><b>Unsupervised Representation Learning for 3D Expansion Microscopy</b> — EMBL Heidelberg</summary>
+### [hest-expression](https://github.com/bsa674/hest-expression)
 
-<br/>
+Predicts spatial gene expression in breast cancer from H&E histology, using frozen pathology foundation models.
 
-A modality-agnostic deep learning framework that extracts morphological features directly from raw U-ExM image volumes. No manual segmentation. No labelled training set.
+- Ridge regression on H-optimus-0 embeddings reaches a mean per-gene Pearson correlation of **0.61** in held-out patients, against 0.54 for Phikon. This covers 50 high-variance genes in four patients.
+- Tests whether tissue context or measured RNA adds anything, with controls fixed before the results were seen.
+- Includes a Nextflow workflow, a prediction API with Docker, and an interactive results page.
 
-| | |
-|:---|:---|
-| **Stack** | PyTorch · VAEs · Self-supervised learning · 3D image processing |
-| **Scale** | Ultrastructural phenotyping across free-living unicellular eukaryotes spanning the tree of life |
-| **Approach** | Latent-space morphology extraction from unlabelled volumetric data |
-| **Output** | Quantitative cell biology at scale, transferable across imaging modalities |
-| **Status** | Active — May 2026 to present |
-| **Repository** | Ongoing research |
+`PyTorch` `Foundation models` `Spatial transcriptomics` `Nextflow` `Docker`
 
-Manual segmentation is the bottleneck in quantitative microscopy: it does not scale, and it bakes the annotator's assumptions into the result. This framework removes the step entirely, learning morphological representations directly from raw volumes. The current application is mapping centrin structural diversity across the eukaryotic tree, a comparison that would be intractable by hand.
+### [Spatial Omics Handbook](https://bsa674.github.io/spatial-omics-handbook/)
 
-</details>
+A free handbook for people new to the field, with 3D scenes, interactive figures and worked examples in Python and R. Written with AI assistance and not reviewed by an expert, so check its sources. [Source](https://github.com/bsa674/spatial-omics-handbook)
 
-<details>
-<summary><b>Explainable ML Pipeline for Antimicrobial Resistance</b> — Published, <i>Bioinformatics Advances</i></summary>
+`Spatial omics` `Python` `R` `JavaScript`
 
-<br/>
+### More projects
 
-A resistance-prediction pipeline for *Pseudomonas aeruginosa* with SHAP-based interpretability surfacing the genomic features that actually drive resistance.
-
-| | |
-|:---|:---|
-| **Stack** | Python · scikit-learn · SHAP · Genomic feature engineering |
-| **Performance** | 90%+ prediction accuracy |
-| **Interpretability** | SHAP attribution across genomic determinants |
-| **Impact** | Peer-reviewed publication, Oxford Academic, August 2025 |
-| **Publication** | [10.1093/bioadv/vbaf190](https://doi.org/10.1093/bioadv/vbaf190) |
-
-A resistance classifier that cannot explain itself is useless to the clinician who has to act on it. The interpretability layer was the point of the work rather than an add-on: SHAP attribution over the genomic feature set identifies which determinants drive each prediction, turning a score into a hypothesis a microbiologist can test.
-
-</details>
-
-<details>
-<summary><b>RNA 3D Structure Prediction Meta-Server</b> — IIMCB Warsaw</summary>
-
-<br/>
-
-An ensemble meta-server combining RosettaFoldNA and DRFold2 predictions into composite structural inputs for SimRNA.
-
-| | |
-|:---|:---|
-| **Stack** | Python · RosettaFoldNA · DRFold2 · SimRNA · HPC |
-| **Scale** | High-throughput structural bioinformatics workflow |
-| **Performance** | 40% reduction in end-to-end processing time through parallelisation |
-| **Impact** | ERASMUS+ research placement, Polish Academy of Sciences |
-| **Repository** | Institutional |
-
-Single-predictor RNA structure pipelines inherit the failure modes of whichever model you picked. Ensembling two independent predictors into composite inputs for SimRNA hedges that risk, and parallelising the workflow across HPC nodes made the ensemble cheap enough to be the default rather than a luxury.
-
-</details>
-
-<details>
-<summary><b>Transcriptomics × Structural Biology Integration</b> — Max Planck Institute, Göttingen</summary>
-
-<br/>
-
-Automated AlphaFold structure-prediction pipelines evaluating the functional impact of transcriptomic change, in Dr. Peter Lenart's lab.
-
-| | |
-|:---|:---|
-| **Stack** | AlphaFold · Python · Transcriptomics · Multi-omics |
-| **Scope** | 3′ UTR regulatory analysis during oocyte maturation |
-| **Methods** | Motif discovery · RNA secondary structure · Pathway enrichment |
-| **Impact** | Structural consequence prediction for differentially expressed transcripts |
-| **Repository** | Institutional |
-
-Differential expression tells you a transcript changed. It does not tell you whether the protein still folds. This pipeline closes that gap by running structure prediction automatically over transcriptomic hits, alongside regulatory analysis of the 3′ UTR landscape during oocyte maturation.
-
-</details>
-
-<details>
-<summary><b>Castor — CRISPR Guide RNA Design Tool</b> — University of Göttingen</summary>
-
-<br/>
-
-A full-stack tool that takes a FASTA file and returns ranked, feature-annotated gRNA candidates.
-
-| | |
-|:---|:---|
-| **Stack** | Python · XGBoost · Random Forest · ViennaRNA · Streamlit |
-| **Model** | Stacking ensemble regressor over structural and one-hot sequence features |
-| **Features** | Minimum free energy · Base-pairing probability · Ensemble energy · Helical properties |
-| **Scope** | Authentication, project management, interactive Plotly visualisations, CSV export |
-| **Role** | Project lead — ML development and database curation |
-| **Repository** | [CRISPR-Guide-RNA-Design-Tool](https://github.com/bsa674/CRISPR-Guide-RNA-Design-Tool) |
-
-Guide RNA selection is usually a spreadsheet exercise with a scoring heuristic attached. Castor replaces the heuristic with a stacking ensemble trained on curated efficacy data, then annotates each candidate with the thermodynamic features driving its score — so a wet-lab researcher gets both a ranking and a reason.
-
-</details>
-
-<details>
-<summary><b>Small Non-Coding RNA Prediction in <i>Salmonella enterica</i></b> — NIT Durgapur</summary>
-
-<br/>
-
-Computational prediction of sRNAs combining ViennaRNA feature extraction with a structured ML pipeline.
-
-| | |
-|:---|:---|
-| **Stack** | Python · ViennaRNA · scikit-learn |
-| **Methods** | Thermodynamic feature engineering · Structured classification pipeline |
-| **Impact** | Poster, International Conference on Global Disease Biology, 2024 |
-| **Repository** | Research project |
-
-</details>
-
-<details>
-<summary><b>Allergenic Protein Classification</b> — NIT Durgapur</summary>
-
-<br/>
-
-An ensemble voting classifier separating allergenic from non-allergenic proteins.
-
-| | |
-|:---|:---|
-| **Stack** | Python · scikit-learn · CD-HIT |
-| **Features** | Physicochemical properties · Motif patterns · Secondary structure |
-| **Data** | Curated from COMPARE-2024, Allergen Online, AlgPred 2.0 |
-| **Repository** | Research project |
-
-</details>
+| Project | What it does | Tools |
+|:---|:---|:---|
+| [The Deep Learners](https://github.com/bsa674/The-Deep-Learners) | One shared BERT encoder for sentiment, similarity and paraphrase detection, plus BART for writing paraphrases. I led the team of three. | PyTorch, BERT, BART |
+| [Castor](https://github.com/bsa674/CRISPR-Guide-RNA-Design-Tool) | Finds CRISPR guide RNAs in a sequence, ranks them with a pretrained efficacy model and notes how each one folds. Team project. | Python, RNA folding |
+| [Airbnb Barcelona](https://github.com/bsa674/AirBnB_Barcelona) | Predicts prices from tables, calendars, review sentiment, maps and photos, comparing several models with a stacked ensemble. | XGBoost, LightGBM, CatBoost |
+| Cancer type from microbiome data | Compares tree ensembles and a deep network on TCGA-derived data across four normalisations. Best setup: balanced accuracy 0.72, AUC 0.95. | Gradient boosting, MLP |
+| Allergenic protein classification | Ensemble voting classifier on motif and physicochemical features, with 10-fold cross-validation. | scikit-learn |
+| Small RNAs in *Salmonella enterica* | Predicts sRNA-related function from clustering and structural features. Poster, 2024. | ViennaRNA, CD-HIT |
 
 ---
 
-## Experience
+## Research Experience
 
-### Theory@EMBL Fellow · Scientific Trainee — European Molecular Biology Laboratory
-`May 2026 — Present` · `Heidelberg, Germany`
+### Technical Trainee, Data Science Center · EMBL
+`Nov 2026 to now` · `Heidelberg, Germany`
 
-Developing unsupervised representation learning frameworks for 3D morphological analysis of ultrastructure expansion microscopy data, under a competitive fellowship supporting computational research across EMBL's units.
+- Work on an in-situ transcriptomics pipeline: image registration and transcript spot detection, as Nextflow workflows
+- Develop deep learning methods that combine 3D X-ray imaging with light sheet microscopy of the same tissue
 
-- Designing modality-agnostic VAE and self-supervised architectures for unlabelled 3D image volumes
-- Removing manual segmentation and labelled-data requirements from the quantitative microscopy workflow
-- Applying the framework to centrin structural diversity across free-living unicellular eukaryotes
-- Building reproducible PyTorch training and evaluation pipelines for large volumetric datasets
+### Theory@EMBL Fellow, MSc thesis · EMBL
+`May to Oct 2026` · `Heidelberg, Germany` · with Gautam Dey and Constantin Pape
 
-`PyTorch` `VAEs` `Self-supervised learning` `3D bioimaging` `Representation learning`
+- Applied pretrained vision models, without fine-tuning, to 3D expansion microscopy of centrin in microbial eukaryotes
+- Ran the analysis on a Slurm GPU cluster and built an interactive dashboard to explore it
+- Results are not public yet
 
-### Student Research Assistant — Max Planck Institute for Multidisciplinary Sciences
-`Jan 2025 — Apr 2026` · `Göttingen, Germany`
+### Student Research Assistant · Max Planck Institute for Multidisciplinary Sciences
+`Jan 2025 to Apr 2026` · `Göttingen, Germany` · lab of Peter Lenart
 
-Structural and transcriptomic integration in Dr. Peter Lenart's lab.
+- Studied the conserved function of exportin-6 in the jellyfish *Clytia hemisphaerica*, for a study of oocyte meiosis
+- Resolved three fragmented database entries into a single gene model
+- Profiled its expression across 15 life-cycle stages and predicted the *Clytia* and *Xenopus* structures with AlphaFold
+- Co-authored the [bioRxiv preprint](https://doi.org/10.64898/2026.09.16.751942)
 
-- Automated AlphaFold structure-prediction pipelines assessing the functional impact of transcriptomic change
-- Analysed 3′ UTR regulatory regions during oocyte maturation
-- Motif discovery, RNA secondary structure analysis and pathway enrichment
+### ERASMUS+ Research Intern · IIMCB
+`Oct to Dec 2025` · `Warsaw, Poland`
 
-`AlphaFold` `Transcriptomics` `Multi-omics` `Pipeline automation`
+- Built a meta-server for RNA 3D structure prediction that integrates Boltz, DRFold2, Protenix and RhoFold+
+- Wrote the Python pipeline that turns their predictions into distance restraints and drives SimRNA simulations
 
-### ERASMUS+ Research Intern — IIMCB, Polish Academy of Sciences
-`Oct 2025 — Dec 2025` · `Warsaw, Poland`
+### Bioinformatics Research Intern · University of Delhi
+`May to Jul 2023` · `New Delhi, India`
 
-Built an RNA 3D structure prediction meta-server ensembling RosettaFoldNA and DRFold2 into composite inputs for SimRNA.
-
-- Reduced end-to-end processing time by 40% through parallel computing
-- Designed the ensembling strategy and HPC orchestration
-
-`RosettaFoldNA` `SimRNA` `HPC` `Parallel computing`
-
-### Research Intern — University of Delhi
-`May 2023 — Jul 2023` · `Delhi, India`
-
-Developed an antimicrobial resistance prediction pipeline with SHAP interpretability, later published in *Bioinformatics Advances*.
-
-`scikit-learn` `SHAP` `Genomics` `Explainable AI`
+- Developed a pipeline that predicts antibiotic resistance in *Pseudomonas aeruginosa* with over 90% accuracy
+- Used SHAP to identify the genomic features behind each prediction
+- Co-authored the [paper in *Bioinformatics Advances*](https://doi.org/10.1093/bioadv/vbaf190)
 
 ---
 
-## Achievements
+## Education, Awards and Training
 
-<div align="center">
-
-| Recognition | Details |
+| | |
 |:---|:---|
-| **Peer-Reviewed Publication** | *An explainable machine learning pipeline for prediction of antimicrobial resistance in Pseudomonas aeruginosa* — Bioinformatics Advances, Oxford Academic, 2025 |
-| **Theory@EMBL Fellowship** | Competitive fellowship supporting computational research across EMBL units, EMBL Heidelberg |
-| **MSc with Distinction** | GPA 1.3 on the German 1.0–5.0 scale, University of Göttingen |
-| **Perfect Undergraduate GPA** | 4.0 GPA, BTech Biotechnology, NIT Durgapur — Institute of National Importance |
-| **ERASMUS+ Research Scholarship** | EU mobility scholarship funding a structural bioinformatics placement in Warsaw |
-| **Conference Poster** | sRNA prediction in *Salmonella enterica*, International Conference on Global Disease Biology, 2024 |
-| **International Research Footprint** | Research across four countries — India, Germany, Poland, Denmark |
-
-</div>
+| **2024 to 2026** | MSc Computational Biology and Bioinformatics, University of Göttingen. GPA 1.3 (German scale, 1.0 is highest) |
+| **2020 to 2024** | BTech Biotechnology, NIT Durgapur. GPA 4.0/4.0, First Class with Distinction |
+| **2026** | Theory@EMBL Fellowship, EMBL Heidelberg |
+| **2025** | Erasmus+ Fellowship, for research at IIMCB Warsaw |
+| **Jul 2026** | Lisbon Machine Learning Summer School (LxMLS), Instituto Superior Técnico |
+| **Aug 2025** | Summer School in Applied Deep Learning in Bioinformatics, University of Copenhagen |
 
 ---
 
-## Fellowships & Training
+## Tech Stack
 
-**European Molecular Biology Laboratory**
+<img src="https://skillicons.dev/icons?i=python,r,java,bash,pytorch,sklearn,docker,git,linux,anaconda&theme=dark" alt="Python, R, Java, Bash, PyTorch, scikit-learn, Docker, Git, Linux, Conda" />
 
-<img src="https://img.shields.io/badge/Theory@EMBL_Fellowship-2026-7C3AED?style=for-the-badge&labelColor=1e1b4b" />
-
-**University of Göttingen**
-
-<img src="https://img.shields.io/badge/MSc_Computational_Biology_&_Bioinformatics-Distinction-6D28D9?style=for-the-badge&labelColor=1e1b4b" />
-
-**University of Copenhagen**
-
-<img src="https://img.shields.io/badge/Applied_Deep_Learning_in_Bioinformatics-2025-5B21B6?style=for-the-badge&labelColor=1e1b4b" />
-
-**European Commission**
-
-<img src="https://img.shields.io/badge/ERASMUS+_Research_Scholarship-2025-4C1D95?style=for-the-badge&labelColor=1e1b4b" />
-
-**NIT Durgapur**
-
-<img src="https://img.shields.io/badge/BTech_Biotechnology-GPA_4.0-312E81?style=for-the-badge&labelColor=0D1117" />
-
----
-
-## Research & Publication Profiles
-
-<div align="center">
-
-<a href="https://doi.org/10.1093/bioadv/vbaf190"><img src="https://img.shields.io/badge/Bioinformatics_Advances-Read_the_Paper-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=1e1b4b" /></a>
-
-<a href="https://orcid.org/ORCID_ID"><img src="https://img.shields.io/badge/ORCID-Publication_Record-6D28D9?style=for-the-badge&logo=orcid&logoColor=white&labelColor=1e1b4b" /></a>
-
-<a href="https://scholar.google.com/citations?user=SCHOLAR_ID"><img src="https://img.shields.io/badge/Google_Scholar-Citations-5B21B6?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=1e1b4b" /></a>
-
-<a href="https://bsa674.github.io/publications.html"><img src="https://img.shields.io/badge/Full_Publication_List-Portfolio-4C1D95?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1e1b4b" /></a>
-
-</div>
+- **Machine learning:** representation and self-supervised learning, vision foundation models, transformers, VAEs, graph neural networks, biological language models, ensembles, SHAP
+- **Imaging:** 3D, expansion and light sheet microscopy, X-ray imaging, image registration, spot detection
+- **Omics and structure:** spatial and bulk transcriptomics, AlphaFold, RNA 3D structure prediction, SimRNA
+- **Workflows:** Nextflow, Slurm, Conda, Jupyter, Streamlit, Plotly
 
 ---
 
@@ -358,74 +144,19 @@ Developed an antimicrobial resistance prediction pipeline with SHAP interpretabi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bsa674&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&icon_color=8B5CF6&border_color=4C1D95&border_radius=10" height="170" />
-<img src="https://streak-stats.demolab.com?user=bsa674&background=0D1117&ring=A78BFA&fire=7C3AED&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8B5CF6&sideNums=A78BFA&currStreakNum=A78BFA&border=4C1D95&border_radius=10" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=bsa674&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&icon_color=8B5CF6&border_color=4C1D95&border_radius=10" height="170" alt="GitHub statistics" />
+<img src="https://streak-stats.demolab.com?user=bsa674&background=0D1117&ring=A78BFA&fire=7C3AED&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8B5CF6&sideNums=A78BFA&currStreakNum=A78BFA&border=4C1D95&border_radius=10" height="170" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsa674&layout=compact&langs_count=8&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&border_color=4C1D95&border_radius=10" height="160" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/bsa674/bsa674/output/snake-dark.svg" width="100%" />
-
-</div>
-
----
-
-## Current Focus
-
-```yaml
-name: Bishal Samanta
-role: Theory@EMBL Fellow · Scientific Trainee
-location: EMBL Heidelberg, Germany
-
-learning:
-  - diffusion models for volumetric biological data
-  - geometric deep learning on molecular graphs
-  - foundation models for microscopy
-
-building:
-  - unsupervised 3D morphological analysis framework for U-ExM
-  - reproducible PyTorch pipelines for large volumetric datasets
-  - open-source releases of past research code
-
-exploring:
-  - cross-modality transfer in bioimage representation learning
-  - interpretability methods for latent morphological space
-  - scaling ultrastructural phenotyping across the eukaryotic tree
-
-open_to:
-  - PhD positions in ML for the life sciences
-  - machine learning scientist roles
-  - research collaborations in bioimaging and multi-omics
-
-contact: bsamanta674@gmail.com
-```
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:bsamanta674@gmail.com"><img src="https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/bsa674/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/bsa674"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://bsa674.github.io"><img src="https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=aboutdotme&logoColor=white" /></a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsa674&layout=compact&langs_count=8&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&border_color=4C1D95&border_radius=10" height="160" alt="Most used languages" />
 
 <br/><br/>
 
-<i>Biology writes in a language machines were never taught. My work is the translation.</i>
+<img src="https://raw.githubusercontent.com/bsa674/bsa674/output/snake-dark.svg" width="100%" alt="Animated snake moving across the GitHub contribution graph" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:1e1b4b&height=140&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:1e1b4b&height=140&section=footer" width="100%" alt="" />
 
 </div>
